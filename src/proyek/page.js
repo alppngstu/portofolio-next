@@ -1,0 +1,18 @@
+
+export const metadata = {
+  title: "Proyek",
+  description: "Daftar proyek HTML, CSS, dan JavaScript karya saya.",
+};
+
+export default function DaftarProyek() {
+  return (
+    <main className="mx-auto max-w-5xl px-4 py-10">
+      <h1 className="text-3xl font-bold text-utama md:text-4xl">
+        Proyek Saya
+      </h1>
+      <p className="mt-3 text-lg text-gray-700">
+        Halaman ini akan berisi daftar proyek saya.
+      </p>
+    </main>
+  );
+}
