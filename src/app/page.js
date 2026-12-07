@@ -58,17 +58,17 @@ export default function Home() {
             {proyekTerbaru.map((proyek) => (
               <article
                 key={proyek.slug}
-                className="rounded-xl border p-4"
+                className="rounded-xl border border-gray-200 p-4 dark:border-gray-700 dark:bg-gray-800"
               >
-                <h3 className="text-lg font-bold text-utama">
+                <h3 className="text-lg font-bold text-utama dark:text-white">
                   {proyek.nama}
                 </h3>
-                <p className="mt-2 text-gray-700">
+                <p className="mt-2 text-gray-700 dark:text-gray-300">
                   {proyek.deskripsi}
                 </p>
                 <a
                   href={`/proyek/${proyek.slug}`}
-                  className="mt-4 inline-block font-medium text-blue-600 hover:underline"
+                  className="mt-4 inline-block font-medium text-blue-600 hover:underline dark:text-orange-400"
                 >
                   Lihat Detail →
                 </a>

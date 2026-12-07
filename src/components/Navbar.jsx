@@ -1,8 +1,8 @@
-
 "use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import TombolTema from "./TombolTema";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -15,9 +15,12 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="w-full bg-white shadow-sm">
+    <nav className="w-full bg-white text-gray-900 shadow-sm dark:bg-gray-900 dark:text-white">
       <div className="mx-auto max-w-5xl px-4 py-4 flex items-center justify-between">
-        <Link href="/" className="text-xl font-bold text-utama">
+        <Link
+          href="/"
+          className="text-xl font-bold text-utama dark:text-white"
+        >
           Portofolio
         </Link>
 
@@ -34,8 +37,8 @@ export default function Navbar() {
                 href={item.href}
                 className={
                   aktif
-                    ? "text-blue-600 font-bold border-b-2 border-blue-600"
-                    : "text-gray-700 hover:text-blue-600"
+                    ? "text-blue-600 font-bold border-b-2 border-blue-600 dark:text-red-400 dark:border-red-400"
+                    : "text-gray-700 hover:text-blue-600 dark:text-gray-300 dark:hover:text-white"
                 }
               >
                 {item.nama}
@@ -43,6 +46,8 @@ export default function Navbar() {
             );
           })}
         </div>
+
+        <TombolTema />
       </div>
     </nav>
   );
