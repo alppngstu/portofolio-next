@@ -1,36 +1,45 @@
-﻿
+﻿import Link from "next/link";
+import { supabase } from "@/lib/supabase";
 import FilterProyek from "@/components/FilterProyek";
 
-const daftarProyek = [
-  {
-    slug: "website-portfolio",
-    judul: "Website Portfolio",
-    deskripsi: "Website portfolio pribadi menggunakan Next.js.",
-    kategori: "Next.js",
-  },
-  {
-    slug: "aplikasi-kasir",
-    judul: "Aplikasi Kasir",
-    deskripsi: "Aplikasi kasir sederhana untuk transaksi.",
-    kategori: "JavaScript",
-  },
-  {
-    slug: "desain-ui",
-    judul: "Desain UI",
-    deskripsi: "Desain antarmuka pengguna aplikasi modern.",
-    kategori: "CSS",
-  },
-];
+export default async function ProyekPage() {
+  const { data: proyek, error } = await supabase
+    .from("projects")
+    .select("*")
+    .order("created_at", { ascending: true });
 
-export default function DaftarProyek() {
+  if (error) {
+    return (
+      <main className="mx-auto max-w-5xl px-4 py-10">
+        <h1 className="text-3xl font-bold">Daftar Proyek</h1>
+        <p className="mt-4 text-red-500">
+          Gagal mengambil data proyek.
+        </p>
+      </main>
+    );
+  }
+
+  if (!proyek || proyek.length === 0) {
+    return (
+      <main className="mx-auto max-w-5xl px-4 py-10">
+        <h1 className="text-3xl font-bold">Daftar Proyek</h1>
+        <p className="mt-4">Belum ada proyek.</p>
+      </main>
+    );
+  }
+
   return (
-    <main className="mx-auto w-full max-w-5xl px-4 py-10 text-gray-900 dark:text-white">
-      <h1 className="text-3xl font-bold text-utama dark:text-white md:text-4xl">
-        Proyek Saya
+    <main className="mx-auto max-w-5xl px-4 py-10">
+      <h1 className="text-3xl font-bold text-utama dark:text-white">
+        Daftar Proyek
       </h1>
 
-      <div className="mt-6">
-        <FilterProyek proyek={daftarProyek} />
+      <p className="mt-2 text-gray-600 dark:text-gray-300">
+        Berikut adalah proyek-proyek yang telah saya kerjakan.
+      </p>
+
+      <div className="mt-8">
+        <FilterProyek proyek={proyek} />
       </div>
     </main>
   );

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8F3FF"/>
+      <stop offset="1" stop-color="#D9E7FF"/>
+    </linearGradient>
+    <linearGradient id="calculator" x1="420" y1="150" x2="780" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#284B82"/>
+      <stop offset="1" stop-color="#1D3557"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v675H0z"/>
+  <circle cx="600" cy="338" r="248" fill="#fff" fill-opacity=".72"/>
+  <rect x="440" y="115" width="320" height="445" rx="38" fill="url(#calculator)"/>
+  <rect x="476" y="153" width="248" height="92" rx="16" fill="#F1FAEE"/>
+  <path d="M502 209h132" stroke="#6984A7" stroke-linecap="round" stroke-width="10"/>
+  <circle cx="681" cy="199" r="13" fill="#C1121F"/>
+  <g fill="#F1FAEE">
+    <rect x="477" y="278" width="68" height="58" rx="14"/>
+    <rect x="562" y="278" width="68" height="58" rx="14"/>
+    <rect x="647" y="278" width="77" height="58" rx="14"/>
+    <rect x="477" y="355" width="68" height="58" rx="14"/>
+    <rect x="562" y="355" width="68" height="58" rx="14"/>
+    <rect x="647" y="355" width="77" height="58" rx="14"/>
+    <rect x="477" y="432" width="68" height="58" rx="14"/>
+    <rect x="562" y="432" width="68" height="58" rx="14"/>
+    <rect x="647" y="432" width="77" height="58" rx="14"/>
+  </g>
+  <path d="M510 307h2m83 0h2m84 0h2m-171 77h2m83 0h2m84 0h2m-171 77h2m83 0h2m84 0h2" stroke="#284B82" stroke-linecap="round" stroke-width="12"/>
+  <path d="m872 255 20 20 42-49" stroke="#2B8A62" stroke-linecap="round" stroke-linejoin="round" stroke-width="18"/>
+  <rect x="844" y="226" width="116" height="116" rx="34" stroke="#2B8A62" stroke-width="10"/>
+  <path d="M278 412h96m-48-48v96" stroke="#C1121F" stroke-linecap="round" stroke-width="12"/>
+  <circle cx="326" cy="412" r="62" stroke="#C1121F" stroke-width="8"/>
+</svg>

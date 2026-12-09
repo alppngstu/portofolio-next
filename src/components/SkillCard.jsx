@@ -1,13 +1,18 @@
 
+import {
+  Card,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+
 export default function SkillCard({ nama, level }) {
   return (
-    <div className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm dark:border-gray-700 dark:bg-gray-800">
-      <h3 className="text-lg font-semibold text-utama dark:text-white">
-        {nama}
-      </h3>
-      <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
-        Level: {level}
-      </p>
-    </div>
+    <Card>
+      <CardHeader>
+        <CardTitle>{nama}</CardTitle>
+        <Badge>{level}</Badge>
+      </CardHeader>
+    </Card>
   );
 }

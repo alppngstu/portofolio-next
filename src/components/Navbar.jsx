@@ -21,7 +21,7 @@ export default function Navbar() {
           href="/"
           className="text-xl font-bold text-utama dark:text-white"
         >
-          Portofolio
+          Allif Pangestu Aji
         </Link>
 
         <div className="flex gap-5 font-medium">

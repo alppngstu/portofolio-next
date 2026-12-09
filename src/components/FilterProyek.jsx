@@ -10,10 +10,7 @@ export default function FilterProyek({ proyek }) {
 
   const kategori = [
     "Semua",
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "Next.js",
+    ...new Set(proyek.map((item) => item.kategori)),
   ];
 
   const hasil = proyek.filter((p) => {
@@ -23,7 +20,8 @@ export default function FilterProyek({ proyek }) {
 
     const cocokPencarian =
       p.judul.toLowerCase().includes(kata.toLowerCase()) ||
-      p.deskripsi.toLowerCase().includes(kata.toLowerCase());
+      p.deskripsi.toLowerCase().includes(kata.toLowerCase()) ||
+      p.minggu.toLowerCase().includes(kata.toLowerCase());
 
     return cocokKategori && cocokPencarian;
   });
@@ -70,7 +68,7 @@ export default function FilterProyek({ proyek }) {
       </p>
 
       {hasil.length > 0 ? (
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {hasil.map((p) => (
             <ProyekCard key={p.slug} proyek={p} />
           ))}

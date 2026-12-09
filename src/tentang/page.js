@@ -32,7 +32,8 @@ export default function Tentang() {
         <section className="rounded-2xl border p-6 shadow-sm">
           <h2 className="text-2xl font-bold text-utama">Hobi</h2>
           <ul className="mt-3 list-disc pl-6 text-lg text-gray-700">
-            <li>Mengaji Al-Qur'an</li>
+            <li>Mengaji Al-Qur&apos;an</li>
+            <li>Futsal</li>
           </ul>
         </section>
 
