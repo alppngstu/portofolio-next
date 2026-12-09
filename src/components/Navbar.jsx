@@ -8,11 +8,12 @@ export default function Navbar() {
   const pathname = usePathname();
 
   const menu = [
-    { nama: "Beranda", href: "/" },
-    { nama: "Tentang", href: "/tentang" },
-    { nama: "Proyek", href: "/proyek" },
-    { nama: "Kontak", href: "/kontak" },
-  ];
+  { nama: "Beranda", href: "/" },
+  { nama: "Tentang", href: "/tentang" },
+  { nama: "Proyek", href: "/proyek" },
+  { nama: "Buku Tamu", href: "/buku-tamu" },
+  { nama: "Kontak", href: "/kontak" },
+];
 
   return (
     <nav className="w-full bg-white text-gray-900 shadow-sm dark:bg-gray-900 dark:text-white">
