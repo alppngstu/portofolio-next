@@ -27,6 +27,15 @@ export async function generateMetadata({ params }) {
   return {
     title: item.judul,
     description: item.deskripsi,
+    openGraph: {
+      title: item.judul,
+      description: item.deskripsi,
+      url: `/proyek/${slug}`,
+      siteName: "Portofolio Saya",
+      locale: "id_ID",
+      type: "article",
+      images: [item.gambar_url],
+    },
   };
 }
 

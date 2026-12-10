@@ -1,3 +1,4 @@
+
 import "./globals.css";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -9,11 +10,23 @@ const geistSans = Geist({
 });
 
 export const metadata = {
+  metadataBase: new URL(
+    "https://portofolio-next-6qsg1bko3-alppngstuu-2697.vercel.app/"
+  ),
   title: {
     default: "Portofolio Saya",
     template: "%s | Portofolio Saya",
   },
   description: "Website portofolio pribadi saya",
+
+  openGraph: {
+    title: "Portofolio Saya",
+    description: "Website portofolio pribadi saya",
+    url: "/",
+    siteName: "Portofolio Saya",
+    locale: "id_ID",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }) {
